@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi there, I'm Sondip Kumar 👋
 
-<!--
-**iamsondev/iamsondev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Full Stack Developer** | TypeScript Enthusiast
 
-Here are some ideas to get you started:
+I build fast, scalable, and user-friendly web applications — from pixel-perfect UIs to robust backends.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+`Next.js` `React.js` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS` `Shadcn UI`
+
+**Backend**
+`Node.js` `Express.js` `REST APIs` `JWT` `OAuth`
+
+**Database**
+`PostgreSQL` `Prisma` `MongoDB`
+
+**Tools & Platforms**
+`Git` `GitHub` `Vercel` `Cloudinary` `Stripe` `GSAP` `Framer Motion`
+
+---
+
+## 📌 Featured Projects
+
+🔷 [mdeistore-client](https://github.com/iamsondev/mdeistore-client) — E-commerce frontend (Next.js + TypeScript)
+🔷 [medistore-server](https://github.com/iamsondev/medistore-server) — E-commerce backend (Node.js + Express)
+🔷 [greenvaya_client](https://github.com/iamsondev/greenvaya_client) — Green platform UI (Next.js)
+🔷 [greenvaya_backend](https://github.com/iamsondev/greenvaya_backend) — Green platform API (Node.js)
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamsondev&show_icons=true&theme=dark)
+
+---
+
+## 📬 Let's Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/sondip-kumar) · 🌐 https://sondip-kumar.vercel.app

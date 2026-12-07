@@ -2,169 +2,141 @@
 
 ### Full-Stack Developer | Node.js | TypeScript | Next.js
 
-I build modern web applications with a focus on clean architecture, reliable backend systems, and intuitive user experiences.
+I build full-stack web applications with a strong focus on backend engineering, scalable API development, database design, and maintainable application architecture.
 
-I enjoy transforming ideas into functional products — from designing responsive interfaces and developing RESTful APIs to managing databases and integrating authentication and payment systems.
+I enjoy turning real-world requirements into reliable software — from designing database schemas and building secure REST APIs to developing responsive user interfaces and integrating third-party services.
 
----
-
-## 👨‍💻 About Me
-
-- 💻 Full-Stack Developer passionate about building practical software solutions.
-- 🚀 Experienced in developing full-stack applications using React, Next.js, Node.js, and Express.js.
-- 🗄️ Working with PostgreSQL, Prisma, MongoDB, and Mongoose.
-- 🔐 Interested in authentication, authorization, API design, and database architecture.
-- 🏗️ Enjoy building complete applications with maintainable and scalable code.
-- 🌱 Continuously learning modern technologies and software engineering practices.
+- 💻 Building full-stack applications with TypeScript, Node.js, Express.js, React, and Next.js.
+- 🏗️ Interested in backend architecture, database design, authentication, and multi-tenant systems.
+- 🚀 Experienced in building and deploying end-to-end web applications.
+- 🌐 **Portfolio:** [sondip-kumar.vercel.app](https://sondip-kumar.vercel.app)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sondip-kumar/)
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 **Languages**
+ 
+`JavaScript (ES6+)` `TypeScript` `HTML5` `CSS3`
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+**Frontend Development**
 
-**Frontend**
+`React` `Next.js` `Vite` `Tailwind CSS` `shadcn/ui` `Radix UI` `Redux Toolkit` `RTK Query` `Zustand` `React Hook Form` `TanStack Form` `Zod`
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-000000?style=flat-square&logo=shadcnui&logoColor=white)
+**Backend Development**
 
-**Backend**
+`Node.js` `Express.js` `REST APIs` `JWT Authentication` `Better Auth` `Google OAuth` `Role-Based Access Control`
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
+**Databases & ORM**
 
-**Database & ORM**
+`PostgreSQL` `MongoDB` `Prisma ORM` `Mongoose`
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+**Integrations & Backend Tools**
 
-**Authentication & Integrations**
-
-![Better Auth](https://img.shields.io/badge/Better_Auth-333333?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+`Stripe` `Cloudinary` `Swagger / OpenAPI` `Zod Validation` `bcrypt`
 
 **Tools & Platforms**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+`Git` `GitHub` `Postman` `Vercel` `Render` `pnpm` `npm`
+
+**UI & Animation**
+
+`Framer Motion` `GSAP` `Lucide React`
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💊 1. MediStore — Medicine E-commerce Platform
+### 1. Multi-Tenant SaaS Core Backend
 
-A full-stack medicine e-commerce application designed to simplify online medicine shopping through product management, order processing, and secure payment workflows.
+A multi-tenant SaaS backend designed around tenant isolation, role-based access control, and subscription-based feature management.
 
-**Key Features**
-- Multi-role dashboards and role-based authorization.
-- Medicine catalog and inventory management.
-- Shopping cart and order management.
-- Authentication with Better Auth and Google OAuth.
-- Stripe payment integration.
-- AI-powered Health Assistant.
+**Key Engineering Features**
+- Tenant-aware database architecture with tenant-scoped Prisma queries.
+- JWT-based authentication and role-based authorization.
+- Dynamic subscription plans and feature-based access control.
+- Centralized request validation and error handling.
+- Swagger / OpenAPI API documentation.
+- Project and task management with tenant-level data isolation.
+- CSV export and graceful server shutdown.
 
-**Tech Stack:** Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, Better Auth, Stripe.
+**Tech Stack:** Node.js, TypeScript, Express.js 5, PostgreSQL, Prisma 6, JWT, Zod, Swagger, Helmet.
 
-🔗 [Frontend Repository](https://github.com/iamsondev/mdeistore-client)  
-🔗 [Backend Repository](https://github.com/iamsondev/medistore-server)  
-🌐 [Live Demo](https://medistore-client-bice.vercel.app/)
-
----
-
-### 🌿 2. GreenVaya — Idea Sharing & Funding Platform
-
-A full-stack platform that allows users to share ideas, engage with a community, and support projects through funding.
-
-**Key Features**
-- User authentication with JWT.
-- Admin and Member role management.
-- Idea creation and management.
-- Voting and nested comments.
-- Payment integration with SSLCommerz.
-- Image management with Cloudinary.
-- Filtering, sorting, and pagination.
-
-**Tech Stack:** Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, JWT, SSLCommerz.
-
-🔗 [Frontend Repository](https://github.com/iamsondev/greenvaya_client)  
-🔗 [Backend Repository](https://github.com/iamsondev/greenvaya_backend)  
-🌐 [Live Demo](https://greenvayaclient.vercel.app/)
+**Links:** [Live API](https://multi-tenant-saas-backend-26s6.onrender.com) · [API Documentation](https://multi-tenant-saas-backend-26s6.onrender.com/api/docs) · [Backend Repository](https://github.com/iamsondev/multi-tenant-saas-backend) · [Frontend Repository](https://github.com/iamsondev/multi-tenant-saas-frontend) · [Live Frontend](https://multi-tenant-saas-frontend-one.vercel.app/)
 
 ---
 
-### 🏨 3. GetNest — Hotel Booking Platform
+### 2. MediStore — Online Medicine & Healthcare Platform
 
-A full-stack hotel booking application featuring reservation workflows, hotel management, and multiple user roles.
+A full-stack healthcare e-commerce application that allows customers to browse medicines, manage carts, place orders, and access role-specific dashboards.
 
 **Key Features**
-- Hotel and room management.
-- Hotel search and filtering.
-- Booking and reservation workflows.
-- Hotel owner dashboard.
-- Admin approval and management.
-- Stripe payment integration.
+- Multi-role dashboards for Admin, Moderator, Seller, Customer, and Delivery Agent.
+- Medicine browsing, search, filtering, and inventory management.
+- Cart management and checkout workflows.
+- Google OAuth authentication with Better Auth.
+- Order management and stock validation.
+- AI-powered health assistance.
+- Responsive interface with modern UI components.
 
-**Tech Stack:** MongoDB, Express.js, React, Node.js, Mongoose, Redux Toolkit, Stripe.
+**Tech Stack:** Next.js 16, TypeScript, React, Node.js, Express.js, PostgreSQL, Prisma, Better Auth, Zustand, Zod, Tailwind CSS, shadcn/ui.
 
-🔗 [Repository](https://github.com/iamsondev/hotel-booking-mern)  
-🌐 [Live Demo](https://hotel-booking-mern-delta.vercel.app/)
+**Links:** [Live Application](https://medistore-client-bice.vercel.app/) · [Frontend Repository](https://github.com/iamsondev/mdeistore-client) · [Backend Repository](https://github.com/iamsondev/medistore-server)
 
 ---
 
-### 🐾 4. Pawlume — Pet Adoption Platform
+### 3. GreenVaya — Idea Sharing & Funding Platform
 
-A MERN stack application designed to connect people with pet adoption opportunities and support animal welfare through donation campaigns.
+A full-stack community platform where users can publish environmental ideas, interact with the community, and manage project funding workflows.
 
 **Key Features**
-- Pet listing and adoption requests.
-- Adoption request management.
-- Donation campaigns.
-- User and admin dashboards.
-- Authentication and authorization.
-- Payment integration.
+- JWT-based authentication and role-based access control.
+- Separate Admin and Member dashboards.
+- Idea creation, editing, deletion, and management.
+- Community interactions, voting, and nested comments.
+- Funding and payment workflows.
+- Cloudinary-based image management.
+- Responsive UI with light and dark themes.
 
-**Tech Stack:** MongoDB, Express.js, React, Node.js, JWT, Stripe.
+**Tech Stack:** Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, JWT, Zustand, Zod, Tailwind CSS, shadcn/ui, Cloudinary.
 
-🌐 [Live Demo](https://pawlume-pet-adoptation.netlify.app/)  
-🔗 [Explore Repository](https://github.com/iamsondev?tab=repositories)
+**Links:** [Live Application](https://greenvayaclient.vercel.app/) · [Frontend Repository](https://github.com/iamsondev/greenvaya_client) · [Backend Repository](https://github.com/iamsondev/greenvaya_server)
 
 ---
 
-## 📈 GitHub Statistics
+### 4. GetNest — Hotel & Resort Booking Platform
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamsondev&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
-</p>
+A MERN-based hotel booking application with customer booking workflows, hotel owner management, and administrative moderation.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamsondev&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
-</p>
+**Key Features**
+- Hotel discovery, search, and booking workflows.
+- Hotel owner dashboard for managing hotels and room inventory.
+- Admin approval and hotel listing moderation.
+- Stripe checkout integration.
+- Cloudinary image uploads.
+- Booking, revenue, and platform statistics.
+- Responsive interface with light and dark themes.
+
+**Tech Stack:** React 19, Vite, React Router, Redux Toolkit, RTK Query, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Cloudinary, Stripe.
+
+**Links:** [Live Application](https://hotel-booking-mern-delta.vercel.app/) · [Repository](https://github.com/iamsondev/hotel-booking-mern)
+
+---
+
+## 🎯 Current Focus
+
+- Strengthening backend engineering with Node.js and TypeScript.
+- Designing scalable REST APIs and relational database architectures.
+- Exploring advanced backend patterns and distributed application concepts.
+- Improving testing, code quality, and deployment workflows.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, exchanging ideas, and collaborating on meaningful software projects.
+I'm always interested in learning, building meaningful products, and collaborating on challenging software projects.
 
-- 💼 **LinkedIn:** [sondip-kumar](https://www.linkedin.com/in/sondip-kumar/)
-- 🌐 **Portfolio:** [sondip-kumar.vercel.app](https://sondip-kumar.vercel.app/)
-- 💻 **GitHub:** [iamsondev](https://github.com/iamsondev)
-
----
-
-<p align="center">
-  <i>Building meaningful products. Learning continuously. Growing through engineering.</i>
-</p>
+- **Portfolio:** [sondip-kumar.vercel.app](https://sondip-kumar.vercel.app)
+- **LinkedIn:** [sondip-kumar](https://www.linkedin.com/in/sondip-kumar/)
+- **GitHub:** [iamsondev](https://github.com/iamsondev)
